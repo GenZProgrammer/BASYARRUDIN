@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MUHAMMAD BASYARRUDIN | Portfolio</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet"
+        href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+
+    <!-- Typed JS -->
+    <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+
+<body>
+
+    <!-- Loading -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navbar -->
+<nav>
+    <div class="logo">BASYARRUDIN</div>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#barber">Dinzz Haircutt</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+    <!-- Hero Section -->
+   <section id="home" class="hero">
+
+    <div id="particles-js"></div>
+
+    <div class="hero-content">
+
+        <img
+            src="assets/profile.jpeg"
+            alt="Muhammad Basyarrudin"
+            class="profile"
+        >
+
+        <h1>
+            MUHAMMAD<br>
+            BASYARRUDIN
+        </h1>
+
+        <h2>
+            <span id="typing"></span>
+        </h2>
+
+        <p>
+            Mahasiswa Teknik Elektro Universitas Pamulang yang memiliki
+            minat pada Embedded System, Internet of Things (IoT),
+            Elektronika, dan Teknologi Otomasi.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#contact" class="btn">
+                Hubungi Saya
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- About -->
+    <section id="about" data-aos="zoom-in">
+
+        <h2 class="section-title">
+            Tentang Saya
+        </h2>
+
+        <div class="glass-card">
+
+            <p>
+                Saya adalah mahasiswa Teknik Elektro
+                Universitas Pamulang Angkatan 2023
+                yang memiliki ketertarikan pada bidang
+                Embedded System, Mikrokontroler,
+                Internet of Things (IoT),
+                Sistem Monitoring, dan Otomasi.
+
+                Saya senang mempelajari teknologi baru
+                dan mengembangkan solusi berbasis
+                perangkat keras maupun perangkat lunak
+                untuk menyelesaikan berbagai permasalahan
+                secara efektif dan inovatif.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- Statistics -->
+    <section class="stats">
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="2">0</h3>
+            <p>Projects</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="10">0</h3>
+            <p>Skills</p>
+        </div>
+
+        <div class="stat-card">
+            <h3 class="counter" data-target="2023">0</h3>
+            <p>Started Journey</p>
+        </div>
+
+    </section>
+
+    <!-- Education -->
+    <section id="education"
+        data-aos="flip-up">
+
+        <h2 class="section-title">
+            Pendidikan
+        </h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+
+                <div class="timeline-content">
+
+                    <h3>
+                        Universitas Pamulang
+                    </h3>
+
+                    <p>
+                        Teknik Elektro
+                    </p>
+
+                    <span>
+                        2023 - Sekarang
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Skills -->
+    <section id="skills"
+        data-aos="zoom-in-up">
+
+        <h2 class="section-title">
+            Skills
+        </h2>
+
+        <div class="skills-container">
+
+            <div class="skill-box">
+                <span>Arduino</span>
+                <div class="skill-bar">
+                    <div class="skill-fill arduino"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <span>ESP32</span>
+                <div class="skill-bar">
+                    <div class="skill-fill esp32"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <span>IoT</span>
+                <div class="skill-bar">
+                    <div class="skill-fill iot"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <span>Mikrokontroler</span>
+                <div class="skill-bar">
+                    <div class="skill-fill micro"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <span>Proteus</span>
+                <div class="skill-bar">
+                    <div class="skill-fill proteus"></div>
+                </div>
+            </div>
+
+            <div class="skill-box">
+                <span>MATLAB</span>
+                <div class="skill-bar">
+                    <div class="skill-fill matlab"></div>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Projects -->
+    <section id="projects"
+        data-aos="flip-left">
+
+        <h2 class="section-title">
+            Projects
+        </h2>
+
+        <div class="project-container">
+
+            <div class="project-card">
+
+                <h3>
+                    Smart Home IoT
+                </h3>
+
+                <p>
+                    Sistem kontrol lampu rumah
+                    menggunakan ESP32 dan smartphone
+                    berbasis Internet of Things.
+                </p>
+
+            </div>
+
+            <div class="project-card">
+
+                <h3>
+                    Monitoring Suhu & Kelembaban
+                </h3>
+
+                <p>
+                    Monitoring real-time menggunakan
+                    ESP32 dan sensor DHT22
+                    dengan dashboard data.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="barber" data-aos="fade-down">
+
+    <h2 class="section-title">
+        Dinzz Barber
+    </h2>
+
+    <div class="barber-card">
+
+        <h3>
+            Founder Dinzz Barber
+        </h3>
+
+
+        <p class="barber-desc">
+        Selain aktif sebagai mahasiswa Teknik Elektro, saya juga menjalankan
+        layanan haircut profesional dengan nama <strong>Dinzz Haircut</strong>.
+        Saya memiliki pengalaman dalam berbagai model potongan rambut modern,
+        seperti Low Fade, Mid Fade, High Fade, Taper Fade, French Crop,
+        Textured Crop, Two Block, dan Comma Hair. Saya selalu mengutamakan
+        kerapihan, detail, kenyamanan pelanggan, serta mengikuti tren gaya
+        rambut terkini agar setiap pelanggan mendapatkan hasil terbaik sesuai
+        karakter dan kebutuhannya.
+        </p>
+
+    </div>
+
+</section>
+
+<section id="gallery" data-aos="zoom-in">
+
+    <h2 class="section-title">
+        Haircut Gallery
+    </h2>
+
+    <div class="gallery">
+
+        <img src="assets/hasil-cukur1.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="100">
+
+    <img src="assets/hasil-cukur2.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="200">
+
+    <img src="assets/hasil-cukur3.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="300">
+
+    <img src="assets/hasil-cukur4.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="400">
+    
+     <img src="assets/hasil-cukur5.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="500">
+
+     <img src="assets/hasil-cukur6.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="600">
+
+     <img src="assets/hasil-cukur7.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="700">
+
+     <img src="assets/hasil-cukur8.jpeg"
+     data-aos="flip-up"
+     data-aos-delay="800">
+
+    </div>
+
+</section>
+    <!-- Contact -->
+    <section id="contact"
+        data-aos="fade-up">
+
+        <h2 class="section-title">
+            Contact
+        </h2>
+
+        <div class="contact-box">
+
+            <a href="https://wa.me/62895428133520"
+                target="_blank"
+                class="whatsapp-btn">
+
+                <i class="fab fa-whatsapp"></i>
+                Hubungi Saya
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            © 2026 MUHAMMAD BASYARRUDIN
+            | Teknik Elektro Universitas Pamulang
+        </p>
+
+    </footer>
+
+    <!-- JS -->
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+    <script src="script.js"></script>
+
+    <div id="lightbox">
+
+    <span id="close">&times;</span>
+
+    <img id="lightbox-img">
+
+</div>
+
+</body>
+
+</html>
